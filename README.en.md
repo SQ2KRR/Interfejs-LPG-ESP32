@@ -8,6 +8,12 @@
 
 *Product illustration based on the prototype. Actual photographs are shown below.*
 
+## Installation and source code
+
+[Installation guide PL / EN](docs/INSTALACJA.md) • [Firmware releases](../../releases)
+
+The 0.17.1 source package with neutral brand labels is ready for upload. Automated compilation starts when it is added. Prebuilt BIN files will be published only after a successful build.
+
 ## Why this project?
 
 The idea was to work with different LPG systems without building a separate interface for each one. I wanted a device that could be configured without an additional configuration app, with the option to connect two ECUs and run independent diagnostic sessions.

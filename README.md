@@ -8,6 +8,12 @@ Polski | [English](README.en.md)
 
 *Ilustracja produktowa opracowana na podstawie prototypu. Rzeczywiste fotografie poniżej.*
 
+## Instalacja i kod źródłowy
+
+[Instrukcja instalacji PL / EN](docs/INSTALACJA.md) • [Wydania firmware](../../releases)
+
+Pakiet źródłowy 0.17.1 z neutralnymi napisami marek jest przygotowany do publikacji. Automatyczna kompilacja rozpocznie się po jego dodaniu. Gotowy BIN zostanie udostępniony tylko po udanej kompilacji.
+
 ## Skąd pomysł?
 
 Projekt powstał z potrzeby korzystania z różnych instalacji gazowych bez budowania osobnego interfejsu do każdej z nich. Chciałem mieć urządzenie, które można obsługiwać bez dodatkowej aplikacji konfiguracyjnej, a w razie potrzeby podłączyć dwa sterowniki i prowadzić niezależną diagnostykę.

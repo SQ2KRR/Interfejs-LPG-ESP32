@@ -1,0 +1,58 @@
+name: Budowa firmware 0.17.1 public
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'Interfejs_LPG_0_17_1_PUBLIC_PlatformIO.zip'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  budowa:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Sprawdz i rozpakuj zrodla
+        run: |
+          set -euo pipefail
+          echo 'b778d8e0e399914359559aec56284cfaddae669b5172fa408d1d386941dfce94  Interfejs_LPG_0_17_1_PUBLIC_PlatformIO.zip' | sha256sum -c -
+          unzip -q 'Interfejs_LPG_0_17_1_PUBLIC_PlatformIO.zip' -d "$RUNNER_TEMP/lpg"
+          cd "$RUNNER_TEMP/lpg/Interfejs_LPG_0_17_1"
+          sha256sum -c SHA256SUMS.txt
+      - name: Zainstaluj narzedzia
+        run: python -m pip install platformio==6.1.18 Pillow==11.3.0
+      - name: Testy hosta
+        run: |
+          cd "$RUNNER_TEMP/lpg/Interfejs_LPG_0_17_1"
+          python testy/uruchom_testy.py
+      - name: Kompilacja ESP32
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP/lpg/Interfejs_LPG_0_17_1"
+          mkdir -p "$GITHUB_WORKSPACE/wynik"
+          pio run -e esp32dev 2>&1 | tee "$GITHUB_WORKSPACE/wynik/KOMPILACJA.txt"
+          test -s WYDANIE/Interfejs_LPG_0_17_1_FIRMWARE.bin
+          test -s WYDANIE/Interfejs_LPG_0_17_1_PELNY_OBRAZ_0x0.bin
+          cp WYDANIE/*.bin "$GITHUB_WORKSPACE/wynik/"
+          cd "$GITHUB_WORKSPACE/wynik"
+          sha256sum *.bin > SHA256SUMS.txt
+          zip -q ../Interfejs_LPG_0_17_1_PUBLIC_BIN.zip *.bin SHA256SUMS.txt KOMPILACJA.txt
+      - uses: actions/upload-artifact@v4
+        with:
+          name: Interfejs_LPG_0_17_1_PUBLIC_BIN
+          path: Interfejs_LPG_0_17_1_PUBLIC_BIN.zip
+          if-no-files-found: error
+      - name: Publikuj wydanie wstepne
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          if gh release view v0.17.1-public >/dev/null 2>&1; then
+            echo "Wydanie juz istnieje; nie nadpisujemy plikow."
+          else
+            gh release create v0.17.1-public --target "$GITHUB_SHA" --prerelease --title "Interfejs LPG 0.17.1 public" --notes "Neutralne napisy marek. Testy hosta i kompilacja ESP32 zakonczone; wariant publiczny niepotwierdzony na sprzecie. Zobacz docs/INSTALACJA.md." 'Interfejs_LPG_0_17_1_PUBLIC_PlatformIO.zip' Interfejs_LPG_0_17_1_PUBLIC_BIN.zip
+          fi
