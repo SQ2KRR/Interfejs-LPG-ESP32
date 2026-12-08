@@ -14,7 +14,7 @@ Wydanie publiczne 0.17.1 ma neutralne napisy zamiast znaków graficznych produce
 
 ### 2. Gotowy firmware – bez kompilacji
 
-Po udanej kompilacji pliki będą dostępne na stronie [Releases](../../releases) (wydanie wstępne). Jeśli nie ma wydania, użyj metody 3 po opublikowaniu źródeł. Nie pobieraj przypadkowych BIN.
+Po udanej kompilacji pliki będą dostępne na stronie [Releases](https://github.com/SQ2KRR/Interfejs-LPG-ESP32/releases) (wydanie wstępne). Jeśli nie ma wydania, użyj metody 3 po opublikowaniu źródeł. Nie pobieraj przypadkowych BIN.
 
 Zainstaluj Python 3 i esptool 4.9.0. W Windows:
 ```powershell
@@ -55,7 +55,7 @@ Public firmware 0.17.1 uses neutral brand labels instead of manufacturer artwork
 Use a classic ESP32-WROOM-32 with 4 MB flash (not C3/S3), ST7735, rotary encoder and two buttons. Disconnect LPG ECUs and vehicle power. Use a USB data cable, install the appropriate USB serial driver if needed, and retain your existing firmware/settings backup.
 
 ### 2. Prebuilt firmware
-After a successful build, download the prerelease package from [Releases](../../releases). If unavailable, use method 3 once the source archive is published. Install Python 3 and esptool:
+After a successful build, download the prerelease package from [Releases](https://github.com/SQ2KRR/Interfejs-LPG-ESP32/releases). If unavailable, use method 3 once the source archive is published. Install Python 3 and esptool:
 ```powershell
 py -3 -m pip install esptool==4.9.0
 ```

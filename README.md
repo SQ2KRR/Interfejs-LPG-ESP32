@@ -10,9 +10,9 @@ Polski | [English](README.en.md)
 
 ## Instalacja i kod źródłowy
 
-[Instrukcja instalacji PL / EN](docs/INSTALACJA.md) • [Wydania firmware](../../releases)
+[Instrukcja instalacji PL / EN](docs/INSTALACJA.md) • [Wydania firmware](https://github.com/SQ2KRR/Interfejs-LPG-ESP32/releases)
 
-Pakiet źródłowy 0.17.1 z neutralnymi napisami marek jest przygotowany do publikacji. Automatyczna kompilacja rozpocznie się po jego dodaniu. Gotowy BIN zostanie udostępniony tylko po udanej kompilacji.
+Pakiet źródłowy 0.17.1 z neutralnymi napisami marek jest publikowany w katalogu głównym. Automatyczna kompilacja rozpoczyna się po jego dodaniu. Dostępność gotowego BIN sprawdź w wydaniach firmware.
 
 ## Skąd pomysł?
 
@@ -91,7 +91,7 @@ Sprawdzone parametry nie oznaczają sprawdzenia wszystkich funkcji sterownika. P
 
 [Instrukcja obsługi PL (PDF, wydanie 1.1)](docs/Instrukcja_PL.pdf) zawiera pierwsze uruchomienie, obsługę menu, konfigurację łączności, katalog profili, mapę GPIO, diagnostykę oraz atlas ekranów.
 
-Opis dotyczy firmware **0.17.1**. Według dokumentacji poprawka przeszła 580/580 testów komputerowych; kompilacja docelowa i pełne próby sprzętowe tej wersji nie zostały potwierdzone w pakiecie. Fotografie dokumentują fizyczny prototyp. Ta publikacja zawiera opis i instrukcję, nie pakiet firmware.
+Opis dotyczy firmware **0.17.1**. Według dokumentacji poprawka przeszła 580/580 testów komputerowych; kompilacja docelowa i pełne próby sprzętowe tej wersji nie zostały potwierdzone w pakiecie. Fotografie dokumentują fizyczny prototyp. Wariant publiczny używa neutralnych napisów marek zamiast logotypów widocznych na zdjęciach prototypu. Dostępność pakietu i wynik kompilacji sprawdź w sekcji Instalacja.
 
 ## Bezpieczeństwo
 

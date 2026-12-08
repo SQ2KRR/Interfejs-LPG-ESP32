@@ -10,9 +10,9 @@
 
 ## Installation and source code
 
-[Installation guide PL / EN](docs/INSTALACJA.md) • [Firmware releases](../../releases)
+[Installation guide PL / EN](docs/INSTALACJA.md) • [Firmware releases](https://github.com/SQ2KRR/Interfejs-LPG-ESP32/releases)
 
-The 0.17.1 source package with neutral brand labels is ready for upload. Automated compilation starts when it is added. Prebuilt BIN files will be published only after a successful build.
+The 0.17.1 source package with neutral brand labels is distributed in the repository root. Automated compilation starts when it is added. Check firmware releases for prebuilt BIN availability.
 
 ## Why this project?
 
@@ -91,7 +91,7 @@ Verified parameters do not imply that every ECU function has been tested. See th
 
 [User manual (Polish, PDF, revision 1.1)](docs/Instrukcja_PL.pdf) covers initial setup, menus, connectivity, profile catalogue, GPIO mapping, troubleshooting and a gallery of actual display screens.
 
-This description covers firmware **0.17.1**. The documentation reports 580/580 passing computer-based tests for the patch; target compilation and comprehensive hardware testing of this version were not confirmed in the package. Photographs document the physical prototype. This publication contains the description and manual, not the firmware package.
+This description covers firmware **0.17.1**. The documentation reports 580/580 passing computer-based tests for the patch; target compilation and comprehensive hardware testing of this version were not confirmed in the package. Photographs document the physical prototype. The public variant uses neutral brand labels instead of the logos shown in prototype photographs. Check the Installation section for source and build availability.
 
 ## Safety
 
