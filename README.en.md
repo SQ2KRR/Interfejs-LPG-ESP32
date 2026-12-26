@@ -4,9 +4,9 @@
 
 [Polski](README.md) | English
 
-<p align="center"><img src="images/interfejs-lpg.jpg" width="540" alt="LPG Interface product illustration"></p>
+<p align="center"><a href="images/prototyp.jpg"><img src="images/prototyp.jpg" width="100%" alt="Actual dual-channel ESP32 prototype and TFT display"></a></p>
 
-*Product illustration based on the prototype. Actual photographs are shown below.*
+*Photographs of the author’s actual prototype and display. Click to enlarge.*
 
 ## Installation and source code
 
@@ -19,10 +19,6 @@ The 0.17.1 source package with neutral brand labels is distributed in the reposi
 The idea was to work with different LPG systems without building a separate interface for each one. I wanted a device that could be configured without an additional configuration app, with the option to connect two ECUs and run independent diagnostic sessions.
 
 The device is a communication bridge, not a replacement for LPG service software. It transfers data between an ECU and compatible software on a computer or phone. It does not interpret fuel maps. All device settings are accessible from the front panel, with no account, cloud service or Internet connection required.
-
-## Actual prototype
-
-![Actual device and TFT display](images/prototyp.jpg)
 
 ## Main features
 

@@ -4,9 +4,9 @@
 
 Polski | [English](README.en.md)
 
-<p align="center"><img src="images/interfejs-lpg.jpg" width="540" alt="Interfejs LPG – ilustracja produktowa"></p>
+<p align="center"><a href="images/prototyp.jpg"><img src="images/prototyp.jpg" width="100%" alt="Rzeczywisty dwukanałowy prototyp ESP32 i ekran TFT"></a></p>
 
-*Ilustracja produktowa opracowana na podstawie prototypu. Rzeczywiste fotografie poniżej.*
+*Fotografie własnego prototypu oraz rzeczywistego ekranu. Kliknij, aby powiększyć.*
 
 ## Instalacja i kod źródłowy
 
@@ -19,10 +19,6 @@ Pakiet źródłowy 0.17.1 z neutralnymi napisami marek jest publikowany w katalo
 Projekt powstał z potrzeby korzystania z różnych instalacji gazowych bez budowania osobnego interfejsu do każdej z nich. Chciałem mieć urządzenie, które można obsługiwać bez dodatkowej aplikacji konfiguracyjnej, a w razie potrzeby podłączyć dwa sterowniki i prowadzić niezależną diagnostykę.
 
 Interfejs jest mostem komunikacyjnym, a nie zamiennikiem programu serwisowego LPG. Przekazuje dane pomiędzy sterownikiem a zgodnym oprogramowaniem na komputerze lub telefonie. Nie interpretuje map paliwowych. Wszystkie nastawy urządzenia można zmieniać bezpośrednio z jego panelu. Nie potrzeba konta, chmury ani dostępu do Internetu.
-
-## Rzeczywisty prototyp
-
-![Urządzenie i rzeczywisty ekran TFT](images/prototyp.jpg)
 
 ## Najważniejsze możliwości
 
