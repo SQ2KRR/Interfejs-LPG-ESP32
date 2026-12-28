@@ -94,3 +94,9 @@ This description covers firmware **0.17.1**. The documentation reports 580/580 p
 An independent hobby project, not certified and with no guarantee of compatibility with every ECU. Verify the pinout, voltage levels and electrical interface before connecting. Never apply 12 V to ESP32 GPIO. K-Line requires a suitable transceiver. Start with read-only diagnostics and do not configure the device while driving. Use at your own risk.
 
 Manufacturer names and logos are used for profile identification only. This is not an official product of those companies.
+
+## Licencja / License
+
+Własny kod i dokumentacja projektu: [MIT](LICENSE). Zewnętrzne biblioteki i materiały zachowują własne licencje. / Original project code and documentation: MIT; third-party libraries and materials retain their own licences.
+
+MIT covers the author's original implementation, not third-party libraries, protocol data, trademarks or third-party materials. The historical ZIP remains unchanged.

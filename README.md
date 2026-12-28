@@ -94,3 +94,9 @@ Opis dotyczy firmware **0.17.1**. Według dokumentacji poprawka przeszła 580/58
 Projekt hobbystyczny, bez certyfikacji i bez gwarancji zgodności ze wszystkimi ECU. Przed podłączeniem sprawdź pinout, napięcia i tor elektryczny. Nie podawaj 12 V na GPIO ESP32. K-Line wymaga właściwego transceivera. Rozpoczynaj od odczytu danych, nie konfiguruj podczas jazdy. Użytkowanie na własną odpowiedzialność.
 
 Nazwy i logotypy producentów służą wyłącznie identyfikacji profili. Projekt nie jest oficjalnym produktem tych firm.
+
+## Licencja / License
+
+Własny kod i dokumentacja projektu: [MIT](LICENSE). Zewnętrzne biblioteki i materiały zachowują własne licencje. / Original project code and documentation: MIT; third-party libraries and materials retain their own licences.
+
+MIT dotyczy autorskiej implementacji, nie bibliotek, danych protokołów, znaków producentów ani materiałów osób trzecich. Historyczny pakiet ZIP pozostaje niezmieniony.
