@@ -37,15 +37,23 @@ One device for different LPG systems. It passes data between the controller and 
 2. Flash it over USB with vehicle power disconnected. See the [installation guide](docs/INSTALACJA.md) for the steps.
 3. Check the pinout and voltages before connecting a controller.
 
+## First steps
+
+1. Gather and connect the parts as described in the [build guide (Polish)](docs/BUDOWA.md): ESP32, screen, encoder, two buttons and a 12 V to 5 V converter.
+2. Start the device without a controller and check the menu. Change the factory password and PIN.
+3. Measure the voltage on the controller's data line. Above 3.3 V, use a level converter.
+4. Choose a profile, connect over Bluetooth or Wi-Fi and begin with reading only.
+
 ## Before you use it
 
 - **Never apply 12 V to the ESP32 GPIO pins.** K-Line needs a suitable transceiver.
-- Communication parameters are verified for LPGTECH TECH-324 and BRC Sequent 32. Other profiles come from documentation or are experimental.
+- It works for the author with LPGTECH TECH-324, KING/Vogels and BRC Sequent 32. Other profiles come from documentation or are experimental.
 - Full hardware tests of version 0.17.1 have not been confirmed. Do not change settings while driving.
 - TCP has no password, so use a trusted network only.
 
 ## Documentation
 
+- [Build guide: parts and wiring (Polish)](docs/BUDOWA.md)
 - [User guide, PDF (Polish)](docs/Instrukcja_PL.pdf)
 - [Installation](docs/INSTALACJA.md)
 - [Project status (Polish)](STAN_PROJEKTU.md)
