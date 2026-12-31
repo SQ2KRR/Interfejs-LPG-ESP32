@@ -54,6 +54,7 @@ One device for different LPG systems. It passes data between the controller and 
 ## Documentation
 
 - [Build guide: parts and wiring (Polish)](docs/BUDOWA.md)
+- [Enclosure — 3MF and FreeCAD](hardware/3d/README.md)
 - [User guide, PDF (Polish)](docs/Instrukcja_PL.pdf)
 - [Installation](docs/INSTALACJA.md)
 - [Project status (Polish)](STAN_PROJEKTU.md)

@@ -97,6 +97,10 @@ Projekt hobbystyczny, bez certyfikacji i bez gwarancji zgodności ze wszystkimi 
 
 Nazwy i logotypy producentów służą wyłącznie identyfikacji profili. Projekt nie jest oficjalnym produktem tych firm.
 
+## Obudowa
+
+[Modele 3MF i źródło pokrywy FreeCAD](../hardware/3d/README.md).
+
 ## Licencja / License
 
 Własny kod i dokumentacja projektu: [MIT](../LICENSE). Zewnętrzne biblioteki i materiały zachowują własne licencje. / Original project code and documentation: MIT; third-party libraries and materials retain their own licences.

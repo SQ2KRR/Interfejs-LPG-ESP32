@@ -54,6 +54,7 @@ Jedno urządzenie do różnych instalacji gazowych. Przekazuje dane między ster
 ## Dokumentacja
 
 - [Budowa: części i połączenia](docs/BUDOWA.md)
+- [Obudowa — 3MF i FreeCAD](hardware/3d/README.md)
 - [Instrukcja PDF](docs/Instrukcja_PL.pdf)
 - [Instalacja](docs/INSTALACJA.md)
 - [Stan projektu](STAN_PROJEKTU.md)

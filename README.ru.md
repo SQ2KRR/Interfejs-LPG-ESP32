@@ -54,6 +54,7 @@
 ## Документация
 
 - [Сборка: детали и соединения (на польском)](docs/BUDOWA.md)
+- [Корпус — 3MF и FreeCAD](hardware/3d/README.md)
 - [Инструкция, PDF (на польском)](docs/Instrukcja_PL.pdf)
 - [Установка (на английском)](docs/INSTALACJA.md)
 - [Состояние проекта (на польском)](STAN_PROJEKTU.md)

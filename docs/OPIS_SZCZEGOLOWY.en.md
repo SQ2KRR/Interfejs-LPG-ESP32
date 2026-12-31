@@ -97,6 +97,10 @@ An independent hobby project, not certified and with no guarantee of compatibili
 
 Manufacturer names and logos are used for profile identification only. This is not an official product of those companies.
 
+## Enclosure
+
+[3MF files and FreeCAD cover source](../hardware/3d/README.md).
+
 ## Licencja / License
 
 Własny kod i dokumentacja projektu: [MIT](../LICENSE). Zewnętrzne biblioteki i materiały zachowują własne licencje. / Original project code and documentation: MIT; third-party libraries and materials retain their own licences.

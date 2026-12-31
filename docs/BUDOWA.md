@@ -55,7 +55,11 @@ Dla BRC Sequent 32 zbuduj tor z L9637D według [schematu projektu BRC](https://g
 
 Pozostałe profile czekają na próby. Urządzenie jest przenośnym prototypem: na stałe w samochodzie potrzebuje bezpiecznika oraz ochrony przed przepięciami i odwrotną polaryzacją.
 
+## Obudowa do druku 3D
+
+[Korpus, pokrywa i przycisk — modele 3MF oraz źródło pokrywy FreeCAD](../hardware/3d/README.md).
+
 ## Czego tu jeszcze brakuje
 
 - opisu wyprowadzeń złączy poszczególnych sterowników,
-- plików obudowy do druku.
+- parametrycznych źródeł korpusu i przycisku.
