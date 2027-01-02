@@ -3,7 +3,7 @@
 
 # Interfejs LPG ESP32 0.17.1
 
-[Polski](README.md) · [English](README.en.md) · **Русский**
+[Polski](README.md) · [English](README.en.md) · [Deutsch](README.de.md) · [Français](README.fr.md) · **Русский**
 
 **Двухканальный диагностический интерфейс ГБО с экраном, Bluetooth и Wi-Fi.**
 
